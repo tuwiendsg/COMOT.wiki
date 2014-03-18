@@ -1,1 +1,1 @@
-Welcome to the COMOT wiki! Looking for the [FAQs](https://github.com/tuwiendsg/COMOT/wiki)?
+Welcome to the COMOT wiki! Looking for the [FAQs](https://github.com/tuwiendsg/COMOT/wiki/FAQ)?

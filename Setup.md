@@ -13,5 +13,5 @@
     - "java -jar -XX:MaxPermSize=256m comot-manager.jar -httpPort 8380"
     - configure IP of static MELA, SALSA, rSYBL, information service, RabbitMQ broker in comot-manager\comot-manager-ui\target\config\application.properties
 
-5. (optional) If you want to use dynamic EPSs in OpenStack
+5. (optional) If you wish to use User-managed EPSs in OpenStack
     - information service and RabbitMQ broker must be started on a VM with a public IP
